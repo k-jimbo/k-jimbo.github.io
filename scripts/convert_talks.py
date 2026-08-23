@@ -240,6 +240,17 @@ class Talk:
             return ja
         return en
 
+    def _ja_preferred(self, ja: str, en: str) -> str:
+        """会議名・開催地のように、併記すると同じ場所を2度書くことになる項目用。
+
+        日本語タイトルを持つ発表（＝日本語での発表）は日本語表記だけを使い、
+        英語タイトルも登録されていても英語側を併記しない。
+        """
+        ja, en = ja.strip(), en.strip()
+        if self.has_ja:
+            return ja or en
+        return en or ja
+
     @property
     def display_title(self) -> str:
         return self._bilingual(self.title_ja, self.title_en)
@@ -250,18 +261,20 @@ class Talk:
 
     @property
     def display_venue(self) -> str:
-        return self._localized(self.venue_ja, self.venue_en)
+        return self._ja_preferred(self.venue_ja, self.venue_en)
 
     @property
     def display_location(self) -> str:
-        return self._localized(self.location_ja, self.location_en)
+        return self._ja_preferred(self.location_ja, self.location_en)
 
     @property
     def display_venue_location(self) -> str:
         """「会議名, 開催地」を1行にまとめたもの（発表の言語に合わせる）。"""
-        ja = "、".join(p for p in (self.venue_ja or self.venue_en, self.location_ja) if p)
-        en = ", ".join(p for p in (self.venue_en or self.venue_ja, self.location_en) if p)
-        return self._localized(ja, en)
+        if self.has_ja:
+            parts = (self.venue_ja or self.venue_en, self.location_ja)
+            return "、".join(p for p in parts if p)
+        parts = (self.venue_en or self.venue_ja, self.location_en)
+        return ", ".join(p for p in parts if p)
 
     # --- ファイル名・識別子 ---------------------------------------------------
 

@@ -246,6 +246,13 @@
   text-transform: uppercase;
 }
 
+/* Presenter/author line under a talk title. Same layout as .page__meta but
+   in the regular body text color, since the light gray is hard to read. */
+.page__presenters {
+  @extend .page__meta;
+  color: var(--global-text-color);
+}
+
 
 /*
    Page taxonomy
