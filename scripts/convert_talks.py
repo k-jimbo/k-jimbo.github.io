@@ -125,12 +125,14 @@ class Talk:
 
     @property
     def location_ja(self) -> str:
-        parts = [self.get("開催地(日本語)"), self.get("国・地域")]
+        place = self.get("開催地(日本語)") or self.get("開催地(英語)")
+        parts = [place, self.get("国・地域")]
         return "、".join(p for p in parts if p)
 
     @property
     def location_en(self) -> str:
-        parts = [self.get("開催地(英語)"), self.get("国・地域")]
+        place = self.get("開催地(英語)") or self.get("開催地(日本語)")
+        parts = [place, self.get("国・地域")]
         return ", ".join(p for p in parts if p)
 
     @property
@@ -143,13 +145,18 @@ class Talk:
 
     @property
     def type_label(self) -> str:
-        # 未知の会議種別 (例: "others") は日本語訳が無いので、英語側だけに
-        # そのまま流す（日英が混ざった "招待others" のような表記を避ける）。
-        ja, en = TYPE_LABELS.get(self.conference_type, ("", self.conference_type))
+        ja, en = TYPE_LABELS.get(self.conference_type, ("", ""))
+        if not ja and not en:
+            # 対訳を持たない会議種別 (例: "others")。招待講演ならそう表示し、
+            # それ以外はCSVの値をそのまま英語側に流す（日英が混ざった
+            # "招待others" のような表記を避ける）。
+            if self.invited:
+                return self._localized("招待講演", "Invited Talk")
+            return self._localized("", self.conference_type)
         if self.invited and "招待" not in ja:
             ja = f"招待{ja}" if ja else ""
-            en = f"Invited {en}" if en else "Invited"
-        return self._bilingual(ja, en) if ja or en else ""
+            en = f"Invited {en}" if en else ""
+        return self._localized(ja, en)
 
     @property
     def proceedings_page(self) -> str:
@@ -199,16 +206,62 @@ class Talk:
         return ja or en
 
     @property
+    def has_ja(self) -> bool:
+        """日本語で行われた（日本語タイトルを持つ）発表かどうか。"""
+        return bool(self.title_ja)
+
+    @property
+    def has_en(self) -> bool:
+        """英語で行われた（英語タイトルを持つ）発表かどうか。"""
+        return bool(self.title_en)
+
+    def _localized(self, ja: str, en: str) -> str:
+        """発表そのものの言語に合わせて表示文字列を選ぶ。
+
+        日英両方のタイトルを持つ発表だけ日英併記にし、英語のみの発表には
+        日本語を、日本語のみの発表には英語を混ぜない。欠けている言語の値は
+        もう一方の言語の値で補う。
+        """
+        ja, en = ja.strip(), en.strip()
+        ja_value, en_value = ja or en, en or ja
+        if self.has_ja and self.has_en:
+            return self._bilingual(ja_value, en_value)
+        if self.has_ja:
+            return ja_value
+        if self.has_en:
+            return en_value
+        return self._bilingual(ja_value, en_value)
+
+    def _label(self, ja: str, en: str) -> str:
+        """項目名ラベル。日英併記の発表のみ「日本語 / English」にする。"""
+        if self.has_ja and self.has_en:
+            return f"{ja} / {en}"
+        if self.has_ja:
+            return ja
+        return en
+
+    @property
     def display_title(self) -> str:
         return self._bilingual(self.title_ja, self.title_en)
 
     @property
+    def display_presenters(self) -> str:
+        return self._localized(self.presenters_ja, self.presenters_en)
+
+    @property
     def display_venue(self) -> str:
-        return self._bilingual(self.venue_ja, self.venue_en)
+        return self._localized(self.venue_ja, self.venue_en)
 
     @property
     def display_location(self) -> str:
-        return self._bilingual(self.location_ja, self.location_en)
+        return self._localized(self.location_ja, self.location_en)
+
+    @property
+    def display_venue_location(self) -> str:
+        """「会議名, 開催地」を1行にまとめたもの（発表の言語に合わせる）。"""
+        ja = "、".join(p for p in (self.venue_ja or self.venue_en, self.location_ja) if p)
+        en = ", ".join(p for p in (self.venue_en or self.venue_ja, self.location_en) if p)
+        return self._localized(ja, en)
 
     # --- ファイル名・識別子 ---------------------------------------------------
 
@@ -244,6 +297,7 @@ class Talk:
         title = self.display_title.replace('"', '\\"')
         venue = self.display_venue
         location = self.display_location
+        presenters = self.display_presenters
         permalink = f"/talks/{self.ref()}/"
 
         lines = [
@@ -254,6 +308,8 @@ class Talk:
         if self.type_label:
             lines.append(f"type: '{self.type_label}'")
         lines.append(f"permalink: {permalink}")
+        if presenters:
+            lines.append(f"presenters: '{presenters}'")
         if venue:
             lines.append(f"venue: '{venue}'")
         lines.append(f"date: {self.date_str}")
@@ -268,32 +324,21 @@ class Talk:
         lines.append("---")
         lines.append("")
 
-        if self.title_ja:
-            lines.append(f"**{self.title_ja}**  ")
-            if self.presenters_ja:
-                lines.append(f"{self.presenters_ja}  ")
-            if self.venue_ja:
-                lines.append(f"*{self.venue_ja}*" + (f"、{self.location_ja}" if self.location_ja else "") + "  ")
-            lines.append("")
-        if self.title_en and self.title_en != self.title_ja:
-            lines.append(f"**{self.title_en}**  ")
-            if self.presenters_en:
-                lines.append(f"{self.presenters_en}  ")
-            if self.venue_en:
-                lines.append(f"*{self.venue_en}*" + (f", {self.location_en}" if self.location_en else "") + "  ")
-            lines.append("")
-
-        extra = []
+        # タイトルと講演者はレイアウト側 (_layouts/talk.html) が front matter から
+        # 見出しとして描画するので、本文では繰り返さない。
+        body = []
+        if self.display_venue_location:
+            body.append(self.display_venue_location)
         if self.proceedings_page:
-            extra.append(f"講演論文集 / Proceedings: {self.proceedings_page}")
+            body.append(f"{self._label('講演論文集', 'Proceedings')}: {self.proceedings_page}")
         if self.presentation_number:
-            extra.append(f"発表番号 / Presentation number: {self.presentation_number}")
-        if extra:
-            lines.append("  \n".join(extra))
+            body.append(f"{self._label('発表番号', 'Presentation number')}: {self.presentation_number}")
+        if body:
+            lines.append("  \n".join(body))
             lines.append("")
 
         if self.url:
-            lines.append(f"[講演会情報 / Conference Information]({self.url})")
+            lines.append(f"[{self._label('講演会情報', 'Conference Information')}]({self.url})")
             lines.append("")
         return "\n".join(lines)
 
