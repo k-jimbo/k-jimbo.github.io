@@ -1,16 +1,15 @@
 # data/
 
-researchmap からエクスポートした CSV を置く場所です（サイトには公開されません）。
+サイトのデータの元になるファイルを置く場所です（`data/` はサイトには公開されません）。
 
-- `rm_published_papers<日付>.csv` … 論文
-- `rm_presentations<日付>.csv` … 講演・口頭発表等（独自列「講演論文集のページ番号」「発表番号」を追加可）
+- `site/*.csv` … サイト管理用 CSV（項目ごとに1ファイル）。サイトはこの CSV から作られます。
+- `rm_researchers<日付>/` … researchmap からエクスポートした全データ（JSONL）。
 
-CSV を置いたら、リポジトリのルートで次を実行します。日付が最も新しい CSV が自動で使われます。
+researchmap を更新したら、新しい JSONL を置いて次の 2 つを実行します。
 
 ```
-python scripts/build_data.py
+python scripts/import_researchmap.py   # JSONL → site/*.csv（最新の JSONL を自動で使用）
+python scripts/build_data.py           # site/*.csv → _data/*.json（サイト表示用）
 ```
 
-結果は `_data/publications.json` と `_data/presentations.json` に書き出され、
-業績ページ（`/publications/`、`/en/publications/`）に表示されます。
-古い CSV は削除してかまいません。
+詳しくはリポジトリ直下の README.md を参照してください。

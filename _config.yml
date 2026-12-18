@@ -23,7 +23,7 @@ repository               : "k-jimbo/k-jimbo.github.io"
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
-author:
+author:  # 氏名・所属・写真・リンクは data/site/profile.csv の値が優先される
   # Biographic information
   avatar           : "profile.png"
   name             : "神保 康紀"

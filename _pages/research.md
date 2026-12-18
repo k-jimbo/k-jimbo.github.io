@@ -8,6 +8,8 @@ author_profile: true
 
 <!-- 各テーマに図を入れる場合は images/ に画像を置き、![説明](/images/ファイル名.png) と書く -->
 
+<p class="keyword-list"><strong>研究分野：</strong>{{ site.data.profile.areas.ja | join: "，" }}</p>
+
 連続繊維CFRPを用いた材料押出AM
 ------
 連続炭素繊維を含む材料をノズルから押し出して造形するAMでは，繊維の配置や向きを設計することで，軽量・高強度で部位ごとに剛性を変えた構造を製作できます。

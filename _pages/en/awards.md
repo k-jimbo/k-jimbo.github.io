@@ -6,12 +6,12 @@ alt_url: /awards/
 author_profile: true
 ---
 
-<!-- Content is in _data/awards.yml and _data/grants.yml -->
+<!-- Generated from data/site/awards.csv and data/site/research_projects.csv -->
 
 Awards
 ------
 {% include dated-list.html items=site.data.awards lang="en" empty="Coming soon." %}
 
-Grants
+Research Grants
 ------
 {% include dated-list.html items=site.data.grants lang="en" empty="Coming soon." %}

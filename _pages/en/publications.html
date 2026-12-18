@@ -16,6 +16,7 @@ author_profile: true
   {% if others.size > 0 %}<a href="#other-papers">Other Papers</a>{% endif %}
   <a href="#international">International Conferences</a>
   <a href="#domestic">Domestic Conferences</a>
+  {% if site.data.patents.size > 0 %}<a href="#patents">Patents</a>{% endif %}
 </p>
 
 <h2 id="journal">Peer-Reviewed Journal Papers <span class="bib-count">({{ refereed.size }})</span></h2>
@@ -31,3 +32,8 @@ author_profile: true
 
 <h2 id="domestic">Domestic Conference Presentations <span class="bib-count">({{ domestic.size }})</span></h2>
 {% include bib-list.html items=domestic lang="en" %}
+
+{% if site.data.patents.size > 0 %}
+<h2 id="patents">Patents <span class="bib-count">({{ site.data.patents.size }})</span></h2>
+{% include bib-list.html items=site.data.patents lang="en" %}
+{% endif %}

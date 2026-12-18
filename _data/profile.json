@@ -1,0 +1,69 @@
+{
+  "name": {
+    "ja": "神保 康紀",
+    "en": "Koki Jimbo"
+  },
+  "kana": "ジンボ コウキ",
+  "position": {
+    "ja": "明治大学 理工学部 機械情報工学科 助教",
+    "en": "Assistant Professor, School of Science and Technology Department of Mechanical Engineering Informatics, Meiji University"
+  },
+  "bio": {
+    "ja": "",
+    "en": ""
+  },
+  "location": {
+    "ja": "",
+    "en": ""
+  },
+  "email": "",
+  "image": "https://researchmap.jp/kjimbo/avatar.jpg",
+  "links": [
+    {
+      "label": "researchmap",
+      "url": "https://researchmap.jp/kjimbo",
+      "icon": "fas fa-fw fa-flask"
+    },
+    {
+      "label": "J-GLOBAL",
+      "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202201016237019479",
+      "icon": "fas fa-fw fa-globe"
+    }
+  ],
+  "keywords": {
+    "ja": [
+      "積層造形法，Additive Manufacturing",
+      "Design for Additive Manufacturing (DfAM)",
+      "デジタルファブリケーション",
+      "生産システム",
+      "材料押出法（FFF/FDM）",
+      "連続繊維複合材料",
+      "移動型積層造形法",
+      "多軸加工",
+      "構造最適化",
+      "CFRP"
+    ],
+    "en": [
+      "Additive Manufacturing",
+      "Design for Additive Manufacturing (DfAM)",
+      "Digital fabrication",
+      "Manufacturing system",
+      "Material extrusion",
+      "Continuous fiber composites",
+      "Mobile Additive Manufacturing",
+      "Multi-axis machining",
+      "Structual optimization",
+      "CFRP"
+    ]
+  },
+  "areas": {
+    "ja": [
+      "ものづくり技術（機械・電気電子・化学工学）／設計工学",
+      "ものづくり技術（機械・電気電子・化学工学）／加工学、生産工学"
+    ],
+    "en": [
+      "Manufacturing technology (mechanical, electrical/electronic, chemical engineering) / Design engineering",
+      "Manufacturing technology (mechanical, electrical/electronic, chemical engineering) / Manufacturing and production engineering"
+    ]
+  }
+}

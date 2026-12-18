@@ -8,14 +8,25 @@
 {% if page_lang == "en" %}
   {% assign a_name = author.name_en | default: author.name %}{% assign a_bio = author.bio_en | default: author.bio %}{% assign a_location = author.location_en | default: author.location %}{% assign a_employer = author.employer_en | default: author.employer %}
 {% endif %}
+{% comment %} data/site/profile.csv から生成した _data/profile.json があれば、そちらを優先する {% endcomment %}
+{% assign a_avatar = author.avatar %}{% assign a_email = author.email %}
+{% assign prof = site.data.profile %}
+{% if prof %}
+  {% assign a_name = prof.name[page_lang] | default: a_name %}
+  {% assign a_employer = prof.position[page_lang] | default: a_employer %}
+  {% assign a_bio = prof.bio[page_lang] | default: a_bio %}
+  {% assign a_location = prof.location[page_lang] | default: a_location %}
+  {% assign a_avatar = prof.image | default: a_avatar %}
+  {% assign a_email = prof.email | default: a_email %}
+{% endif %}
 
 <div itemscope itemtype="http://schema.org/Person">
 
   <div class="author__avatar">
-    {% if author.avatar contains "://" %}
-    	<img src="{{ author.avatar }}" alt="{{ a_name }}"  fetchpriority="high" />
+    {% if a_avatar contains "://" %}
+    	<img src="{{ a_avatar }}" alt="{{ a_name }}"  fetchpriority="high" />
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ a_name }}"  fetchpriority="high" />
+    	<img src="{{ a_avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ a_name }}"  fetchpriority="high" />
     {% endif %}
   </div>
 
@@ -38,14 +49,14 @@
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
-      {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
+      {% if a_email %}
+        <li><a href="mailto:{{ a_email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
-      {% if author.researchmap %}
-        <li><a href="{{ author.researchmap }}"><i class="fas fa-fw fa-flask icon-pad-right" aria-hidden="true"></i>researchmap</a></li>
-      {% endif %}
+      {% for l in prof.links %}
+        <li><a href="{{ l.url }}"><i class="{{ l.icon }} icon-pad-right" aria-hidden="true"></i>{{ l.label }}</a></li>
+      {% endfor %}
       {% if author.academia %}
         <li><a href="{{ author.academia }}"><i class="ai ai-academia ai-fw icon-pad-right" aria-hidden="true"></i>Academia</a></li>
       {% endif %}

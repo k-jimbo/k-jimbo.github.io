@@ -1,5 +1,79 @@
 [
   {
+    "id": "55657379",
+    "date": "2026-11-16",
+    "year": "2026",
+    "scope": "international",
+    "invited": false,
+    "featured": false,
+    "ja": {
+      "citation": "Ryoma Tamura, Toshitake Tateno, <strong>Koki Jimbo</strong>, “Fabrication and Process Simulation of Flexible Cellular Structures by Wire Print in FFF using Flexible Polymer Material,” <i>The 21st International Conference on Precision Engineering (ICPE2026)</i>, November 16, 2026.",
+      "links": []
+    },
+    "en": {
+      "citation": "Ryoma Tamura, Toshitake Tateno, <strong>Koki Jimbo</strong>, “Fabrication and Process Simulation of Flexible Cellular Structures by Wire Print in FFF using Flexible Polymer Material,” <i>The 21st International Conference on Precision Engineering (ICPE2026)</i>, November 16, 2026.",
+      "links": []
+    }
+  },
+  {
+    "id": "55375070",
+    "date": "2026-10-29",
+    "year": "2026",
+    "scope": "international",
+    "invited": false,
+    "featured": true,
+    "ja": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Simulation of locomotion and fabrication motion for mobile additive manufacturing using inchworm robot,” <i>Joint Conference of the 45th International Conference on Simulation Technology and the NIFS Conference on “Future-Telescope”: Interlocking Physical Space and Cyber Space via Multiscale Simulation (JSST2026 &amp; NIFS Conference)</i>, October 29, 2026.",
+      "links": []
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Simulation of locomotion and fabrication motion for mobile additive manufacturing using inchworm robot,” <i>Joint Conference of the 45th International Conference on Simulation Technology and the NIFS Conference on “Future-Telescope”: Interlocking Physical Space and Cyber Space via Multiscale Simulation (JSST2026 &amp; NIFS Conference)</i>, October 29, 2026.",
+      "links": []
+    }
+  },
+  {
+    "id": "54876548",
+    "date": "2026-09-08",
+    "year": "2026",
+    "scope": "domestic",
+    "invited": false,
+    "featured": false,
+    "ja": {
+      "citation": "片多岳人，舘野 寿丈，<strong>神保 康紀</strong>：一筆書き工具パスを主要設計変数とするオーゼティック構造のアルゴリズミックモデリングと曲面積層AMによる製作，日本機械学会 2026年度年次大会，東海大学湘南キャンパス，2026年9月8日．",
+      "links": []
+    },
+    "en": {
+      "citation": "Gakuto Katada, Toshitake Tateno, <strong>Koki Jimbo</strong>, “Algorithmic Modeling of Auxetic Structures and Fabrication by Curved-Layer Additive Manufacturing with a Continuous Toolpath as a Key Parameter,” <i>日本機械学会 2026年度年次大会</i>, Tokai University, September 8, 2026.",
+      "links": []
+    }
+  },
+  {
+    "id": "54876778",
+    "date": "2026-09-07",
+    "year": "2026",
+    "scope": "domestic",
+    "invited": false,
+    "featured": true,
+    "ja": {
+      "citation": "<strong>神保康紀</strong>，高木基樹，大西謙吾，林伸太郎，舘野寿丈：材料噴射法のAMによる装飾用義手製作のための異色材料積層における呈色特性の研究，日本機械学会 2026年度年次大会，東海大学湘南キャンパス，2026年9月7日．",
+      "links": [
+        {
+          "label": "講演会情報",
+          "url": "https://pub.confit.atlas.jp/ja/event/jsme2026/presentation/S141-09"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Motoki Takagi, Kengo Ohnishi, Shintaro Hayashi, Toshitake Tateno, “Study on Color Appearance Characteristics in Multi-Color Material Layering for Fabricating Cosmetic Prostheses via Material Jetting-based Additive Manufacturing,” <i>日本機械学会 2026年度年次大会</i>, 東海大学湘南キャンパス, September 7, 2026.",
+      "links": [
+        {
+          "label": "Conference",
+          "url": "https://pub.confit.atlas.jp/ja/event/jsme2026/presentation/S141-09"
+        }
+      ]
+    }
+  },
+  {
     "id": "54639015",
     "date": "2026-08-11",
     "year": "2026",
@@ -127,20 +201,20 @@
     "invited": true,
     "featured": true,
     "ja": {
-      "citation": "<span class=\"bib-tag\">【招待講演】</span> <strong>神保康紀</strong>：補装具製作におけるAM活用，日本機械学会 2025年度年次大会，[F232]特別行事：先端技術フォーラム，アディティブマニュファクチャリング（3Dプリンター）で拓くスポーツ工学，北海道大学 札幌キャンパス，2025年9月9日，発表番号 F232-3．",
+      "citation": "<span class=\"bib-tag\">【招待講演】</span> <strong>神保康紀</strong>：補装具製作におけるAM活用，日本機械学会 2025年度年次大会，特別行事：先端技術フォーラム，アディティブマニュファクチャリング（3Dプリンター）で拓くスポーツ工学，北海道大学 札幌キャンパス，2025年9月9日，発表番号 F232-3．",
       "links": [
         {
           "label": "講演会情報",
-          "url": "https://www.jsme.or.jp/event/25-1/"
+          "url": "https://pub.confit.atlas.jp/ja/event/jsme2025/presentation/F232-3"
         }
       ]
     },
     "en": {
-      "citation": "<span class=\"bib-tag\">[Invited]</span> <strong>神保康紀</strong>：補装具製作におけるAM活用，日本機械学会 2025年度年次大会，[F232]特別行事：先端技術フォーラム，アディティブマニュファクチャリング（3Dプリンター）で拓くスポーツ工学，北海道大学 札幌キャンパス，2025年9月9日，発表番号 F232-3．",
+      "citation": "<span class=\"bib-tag\">[Invited]</span> <strong>神保康紀</strong>：補装具製作におけるAM活用，日本機械学会 2025年度年次大会，特別行事：先端技術フォーラム，アディティブマニュファクチャリング（3Dプリンター）で拓くスポーツ工学，北海道大学 札幌キャンパス，2025年9月9日，発表番号 F232-3．",
       "links": [
         {
           "label": "Conference",
-          "url": "https://www.jsme.or.jp/event/25-1/"
+          "url": "https://pub.confit.atlas.jp/ja/event/jsme2025/presentation/F232-3"
         }
       ]
     }
@@ -149,11 +223,11 @@
     "id": "51127533",
     "date": "2025-09-01",
     "year": "2025",
-    "scope": "domestic",
+    "scope": "international",
     "invited": false,
     "featured": false,
     "ja": {
-      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Simulation of inchworm robot locomotion via center of gravity control for mobile additive manufacturing,” <i>The 44th International Conference on Simulation Technology</i>, Nebuta Museum WA RASSE, September 1, 2025, pp.108-112.",
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Simulation of inchworm robot locomotion via center of gravity control for mobile additive manufacturing,” <i>The 44th International Conference on Simulation Technology</i>, Nebuta Museum WA RASSE, Japan, September 1, 2025, pp.108-112.",
       "links": [
         {
           "label": "講演会情報",
@@ -162,7 +236,7 @@
       ]
     },
     "en": {
-      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Simulation of inchworm robot locomotion via center of gravity control for mobile additive manufacturing,” <i>The 44th International Conference on Simulation Technology</i>, Nebuta Museum WA RASSE, September 1, 2025, pp.108-112.",
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Simulation of inchworm robot locomotion via center of gravity control for mobile additive manufacturing,” <i>The 44th International Conference on Simulation Technology</i>, Nebuta Museum WA RASSE, Japan, September 1, 2025, pp.108-112.",
       "links": [
         {
           "label": "Conference",
@@ -219,7 +293,7 @@
     "year": "2025",
     "scope": "domestic",
     "invited": false,
-    "featured": true,
+    "featured": false,
     "ja": {
       "citation": "<strong>神保康紀</strong>，森田晋也：材料押出法で一体製作したワイヤ駆動ソフトロボットの変形挙動に関する研究，生産システム部門研究発表講演会2025，山口大学 常盤キャンパス，2025年3月4日，pp.175-178，発表番号 504．",
       "links": [
@@ -230,7 +304,7 @@
       ]
     },
     "en": {
-      "citation": "<strong>Koki Jimbo</strong>, Shinya Morita, “Study on Deformation of a Wire-driven Soft Robot Integrally Fabricated with Material Extrusion,” <i>生産システム部門研究発表講演会2025</i>, Yamaguchi University, March 4, 2025, pp.175-178, No. 504.",
+      "citation": "<strong>Koki Jimbo</strong>, Shinya Morita, “Title Study on Deformation of a Wire-driven Soft Robot Integrally Fabricated with Material Extrusion,” <i>生産システム部門研究発表講演会2025</i>, Yamaguchi University, March 4, 2025, pp.175-178, No. 504.",
       "links": [
         {
           "label": "Conference",
@@ -269,11 +343,11 @@
     "id": "49643068",
     "date": "2024-09-17",
     "year": "2024",
-    "scope": "domestic",
+    "scope": "international",
     "invited": false,
     "featured": false,
     "ja": {
-      "citation": "<strong>Koki Jimbo</strong>, “Study on step motion of inchworm robot for mobile additive manufacturing,” <i>The 43rd JSST Annual International Conference on Simulation Technology &amp; The 23rd Asia Simulation Conference</i>, University of Hyogo, Konan university, September 17, 2024, pp.84-88.",
+      "citation": "<strong>Koki Jimbo</strong>, “Study on step motion of inchworm robot for mobile additive manufacturing,” <i>The 43rd JSST Annual International Conference on Simulation Technology</i>, University of Hyogo, Konan university, Japan, September 17, 2024, pp.84-88.",
       "links": [
         {
           "label": "講演会情報",
@@ -282,7 +356,7 @@
       ]
     },
     "en": {
-      "citation": "<strong>Koki Jimbo</strong>, “Study on step motion of inchworm robot for mobile additive manufacturing,” <i>The 43rd JSST Annual International Conference on Simulation Technology &amp; The 23rd Asia Simulation Conference</i>, University of Hyogo, Konan university, September 17, 2024, pp.84-88.",
+      "citation": "<strong>Koki Jimbo</strong>, “Study on step motion of inchworm robot for mobile additive manufacturing,” <i>The 43rd JSST Annual International Conference on Simulation Technology</i>, University of Hyogo, Konan university, Japan, September 17, 2024, pp.84-88.",
       "links": [
         {
           "label": "Conference",
@@ -299,11 +373,11 @@
     "invited": false,
     "featured": false,
     "ja": {
-      "citation": "<strong>神保康紀</strong>，森田晋也：材料押出法の AM における連続炭素繊維の切断と複合押出に関する研究，日本機械学会 2024年度年次大会，愛媛大学 城北キャンパス，2024年9月10日，発表番号 S142-04．",
+      "citation": "<strong>神保康紀</strong>，森田晋也：材料押出法の AM における連続炭素繊維の切断と複合押出に関する研究，日本機械学会 2024年度 年次大会，愛媛大学 城北キャンパス，2024年9月10日，発表番号 S142-04．",
       "links": []
     },
     "en": {
-      "citation": "<strong>Koki Jimbo</strong>, Shinya Morita, “Study on Cutting and Composite Extrusion of Continuous Carbon Fiber in Material Extrusion-based Additive Manufacturing,” <i>日本機械学会 2024年度年次大会</i>, Ehime University, September 10, 2024, No. S142-04.",
+      "citation": "<strong>Koki Jimbo</strong>, Shinya Morita, “Study on Cutting and Composite Extrusion of Continuous Carbon Fiber in Material Extrusion-based Additive Manufacturing,” <i>日本機械学会 2024年度 年次大会</i>, Ehime University, September 10, 2024, No. S142-04.",
       "links": []
     }
   },
@@ -383,11 +457,11 @@
     "invited": false,
     "featured": false,
     "ja": {
-      "citation": "<strong>神保康紀</strong>，瀬山紗来，森田晋也：材料押出法によるロボットハンドの一体製作に向けた柔軟構造設計法の研究，日本機械学会 2023年度年次大会，東京都立大学，2023年9月6日，発表番号 S142-04．",
+      "citation": "<strong>神保康紀</strong>，瀬山紗来，森田晋也：材料押出法によるロボットハンドの一体製作に向けた柔軟構造設計法の研究，日本機械学会 2023年度 年次大会，東京都立大学（南大沢キャンパス），2023年9月6日，発表番号 S142-04．",
       "links": []
     },
     "en": {
-      "citation": "<strong>Koki Jimbo</strong>, Sara Seyama, Shinya Morita, “Study on design method of flexible structure for integrated fabrication of robot hand fabricated by material extrusion,” <i>日本機械学会 2023年度年次大会</i>, Tokyo Metropolitan University, September 6, 2023, No. S142-04.",
+      "citation": "<strong>Koki Jimbo</strong>, Sara Seyama, Shinya Morita, “Study on design method of flexible structure for integrated fabrication of robot hand fabricated by material extrusion,” <i>日本機械学会 2023年度 年次大会</i>, Tokyo Metropolitan University, September 6, 2023, No. S142-04.",
       "links": []
     }
   },
@@ -464,14 +538,14 @@
     "date": "2023-01-26",
     "year": "2023",
     "scope": "domestic",
-    "invited": true,
+    "invited": false,
     "featured": false,
     "ja": {
-      "citation": "<span class=\"bib-tag\">【招待講演】</span> <strong>神保康紀</strong>：『行き止まりか、躍進か、製造業の最後の分岐点』 ー3Dプリンタでつくる未来への道－，第12回:次世代センシングメソッド創出研究分科会，Online，2023年1月26日．",
+      "citation": "<strong>神保康紀</strong>：『行き止まりか、躍進か、製造業の最後の分岐点』 ー3Dプリンタでつくる未来への道－，第12回:次世代センシングメソッド創出研究分科会，オンライン，2023年1月26日．",
       "links": []
     },
     "en": {
-      "citation": "<span class=\"bib-tag\">[Invited]</span> <strong>神保康紀</strong>：『行き止まりか、躍進か、製造業の最後の分岐点』 ー3Dプリンタでつくる未来への道－，第12回:次世代センシングメソッド創出研究分科会，Online，2023年1月26日．",
+      "citation": "<strong>神保康紀</strong>：『行き止まりか、躍進か、製造業の最後の分岐点』 ー3Dプリンタでつくる未来への道－，第12回:次世代センシングメソッド創出研究分科会，オンライン，2023年1月26日．",
       "links": []
     }
   },
@@ -551,7 +625,7 @@
     "invited": false,
     "featured": false,
     "ja": {
-      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Design of tree-like infill structures for metal material extrusion type of additive manufacturing,” <i>The 5th International Conference on Design Engineering and Science (ICDES2020)</i>, Online, Japan, November 4, 2020, pp.179-184, No. B22.",
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Design of tree-like infill structures for metal material extrusion type of additive manufacturing,” <i>The 5th International Conference on Design Engineering and Science</i>, Online, Japan, November 4, 2020, pp.179-184, No. B22.",
       "links": [
         {
           "label": "講演会情報",
@@ -560,7 +634,7 @@
       ]
     },
     "en": {
-      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Design of tree-like infill structures for metal material extrusion type of additive manufacturing,” <i>The 5th International Conference on Design Engineering and Science (ICDES2020)</i>, Online, Japan, November 4, 2020, pp.179-184, No. B22.",
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Design of tree-like infill structures for metal material extrusion type of additive manufacturing,” <i>The 5th International Conference on Design Engineering and Science</i>, Online, Japan, November 4, 2020, pp.179-184, No. B22.",
       "links": [
         {
           "label": "Conference",
@@ -681,7 +755,7 @@
     "invited": false,
     "featured": false,
     "ja": {
-      "citation": "<span class=\"bib-tag\">【ポスター】</span> <strong>神保康紀</strong>，舘野寿丈：金属材料押出AM製作物の焼成過程における形状ひずみを抑制する格子構造の設計，日本機械学会 2019年度年次大会，秋田大学，2019年9月11日，発表番号 S14319P．",
+      "citation": "<span class=\"bib-tag\">【ポスター】</span> <strong>神保康紀</strong>，舘野寿丈：金属材料押出AM製作物の焼成過程における形状ひずみを抑制する格子構造の設計，日本機械学会年次大会，秋田大学，2019年9月11日，発表番号 S14319P．",
       "links": [
         {
           "label": "講演会情報",
@@ -690,7 +764,7 @@
       ]
     },
     "en": {
-      "citation": "<span class=\"bib-tag\">[Poster]</span> <strong>Koki Jimbo</strong>, Toshitake Tateno, “Design of Lattice Structures for Controlling Shape Error in Baking Process of Fabricated Parts by Metal Material Extrusion in AM,” <i>日本機械学会 2019年度年次大会</i>, Akita University, September 11, 2019, No. S14319P.",
+      "citation": "<span class=\"bib-tag\">[Poster]</span> <strong>Koki Jimbo</strong>, Toshitake Tateno, “Design of Lattice Structures for Controlling Shape Error in Baking Process of Fabricated Parts by Metal Material Extrusion in AM,” <i>日本機械学会年次大会</i>, Akita University, September 11, 2019, No. S14319P.",
       "links": [
         {
           "label": "Conference",
@@ -765,7 +839,7 @@
     "invited": false,
     "featured": false,
     "ja": {
-      "citation": "Toshitake Tateno, <strong>Koki Jinbo</strong>, Haruki Mizokami, “Design of Cell-based Compliant Mechanism in Consideration of Multi-Material Additive Manufacturing,” <i>The 4th International Conference on Design Engineering and Science</i>, NOVOTEL Aachen City, Germany, September 18, 2017, No. 343, No. 143.",
+      "citation": "Toshitake Tateno, <strong>Koki Jinbo</strong>, Haruki Mizokami, “Design of Cell-based Compliant Mechanism in Consideration of Multi-Material Additive Manufacturing,” <i>International Conference on Design Engineering and Science</i>, NOVOTEL Aachen City, Germany, September 18, 2017, No. 343, No. 143.",
       "links": [
         {
           "label": "講演会情報",
@@ -774,7 +848,7 @@
       ]
     },
     "en": {
-      "citation": "Toshitake Tateno, <strong>Koki Jinbo</strong>, Haruki Mizokami, “Design of Cell-based Compliant Mechanism in Consideration of Multi-Material Additive Manufacturing,” <i>The 4th International Conference on Design Engineering and Science</i>, NOVOTEL Aachen City, Germany, September 18, 2017, No. 343, No. 143.",
+      "citation": "Toshitake Tateno, <strong>Koki Jinbo</strong>, Haruki Mizokami, “Design of Cell-based Compliant Mechanism in Consideration of Multi-Material Additive Manufacturing,” <i>International Conference on Design Engineering and Science</i>, NOVOTEL Aachen City, Germany, September 18, 2017, No. 343, No. 143.",
       "links": [
         {
           "label": "Conference",
@@ -817,7 +891,7 @@
     "invited": false,
     "featured": false,
     "ja": {
-      "citation": "<strong>神保康紀</strong>，舘野寿丈：AMによって作成されたセル構造体のセルの大きさが強度に及ぼす影響，日本機械学会 2016年度年次大会，九州大学，2016年9月12日，発表番号 S1430204．",
+      "citation": "<strong>神保康紀</strong>，舘野寿丈：AMによって作成されたセル構造体のセルの大きさが強度に及ぼす影響，日本機械学会年次大会，九州大学，2016年9月12日，発表番号 S1430204．",
       "links": [
         {
           "label": "講演会情報",
@@ -826,7 +900,7 @@
       ]
     },
     "en": {
-      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “The Effect of Cell Size on Strength of Cell Structure Fabricated by AM,” <i>日本機械学会 2016年度年次大会</i>, Kyusyu University, September 12, 2016, No. S1430204.",
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “The Effect of Cell Size on Strength of Cell Structure Fabricated by AM,” <i>日本機械学会年次大会</i>, Kyusyu University, September 12, 2016, No. S1430204.",
       "links": [
         {
           "label": "Conference",

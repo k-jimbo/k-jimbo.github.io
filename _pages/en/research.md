@@ -8,6 +8,8 @@ author_profile: true
 
 <!-- To add a figure, put the image in images/ and write ![description](/images/filename.png) -->
 
+<p class="keyword-list"><strong>Research areas:</strong> {{ site.data.profile.areas.en | join: "; " }}</p>
+
 Material Extrusion AM with Continuous CFRP
 ------
 In material extrusion AM with continuous carbon fiber, designing the placement and orientation of the fibers makes it possible to fabricate lightweight, high-strength structures whose stiffness varies locally.

@@ -1,0 +1,170 @@
+{
+  "current": {
+    "ja": "明治大学 理工学部 機械情報工学科 助教",
+    "en": "Assistant Professor, School of Science and Technology Department of Mechanical Engineering Informatics, Meiji University"
+  },
+  "education": [
+    {
+      "period": {
+        "ja": "2019年4月 – 2022年3月",
+        "en": "Apr 2019 – Mar 2022"
+      },
+      "ja": "明治大学大学院 理工学研究科 機械工学専攻",
+      "en": "Mechanical Engineering Program, Graduate School of Science and Technology, Meiji University"
+    }
+  ],
+  "degrees": [
+    {
+      "period": {
+        "ja": "2022年3月",
+        "en": "Mar 2022"
+      },
+      "ja": "博士（工学）（明治大学）",
+      "en": "Doctor of Engineerng, Meiji University"
+    }
+  ],
+  "experience": [
+    {
+      "period": {
+        "ja": "2025年4月 – 2026年9月",
+        "en": "Apr 2025 – Sep 2026"
+      },
+      "ja": "東京電機大学 工学部 非常勤講師",
+      "en": "Part-time lecturer, School of Engineering, Tokyo Denki University"
+    },
+    {
+      "period": {
+        "ja": "2022年4月 – 2025年3月",
+        "en": "Apr 2022 – Mar 2025"
+      },
+      "ja": "東京電機大学 工学部 先端機械工学科 助教（任期付き）",
+      "en": "Assistant Professor, School of Engineering, Department of Advanced Machinery Engineering, Tokyo Denki University"
+    },
+    {
+      "period": {
+        "ja": "2022年4月 – 2025年3月",
+        "en": "Apr 2022 – Mar 2025"
+      },
+      "ja": "明治大学 理工学部 兼任講師",
+      "en": "Part-time lecturer, School of Science and Technology, Meiji University"
+    },
+    {
+      "period": {
+        "ja": "2021年4月 – 2022年3月",
+        "en": "Apr 2021 – Mar 2022"
+      },
+      "ja": "独立行政法人日本学術振興会 特別研究員DC2",
+      "en": "Research Fellowship for Young Scientists DC2, Japan Society for the Promotion of Science"
+    },
+    {
+      "period": {
+        "ja": "2019年4月 – 2021年3月",
+        "en": "Apr 2019 – Mar 2021"
+      },
+      "ja": "明治大学 理工学部 助手",
+      "en": "Research Assistant, School of Science and Technology, Meiji University"
+    }
+  ],
+  "committees": [
+    {
+      "period": {
+        "ja": "2026年6月 – 現在",
+        "en": "Jun 2026 – present"
+      },
+      "ja": "設計工学会 出版部会委員会委員",
+      "en": "出版部会委員会委員, 設計工学会"
+    },
+    {
+      "period": {
+        "ja": "2023年4月 – 2026年3月",
+        "en": "Apr 2023 – Mar 2026"
+      },
+      "ja": "精密工学会 会誌編集委員",
+      "en": "会誌編集委員, 精密工学会"
+    }
+  ],
+  "memberships": [
+    {
+      "period": {
+        "ja": "2026年4月 – 現在",
+        "en": "Apr 2026 – present"
+      },
+      "ja": "設計工学会",
+      "en": "Japan Society for Design Engineering"
+    },
+    {
+      "period": {
+        "ja": "2022年10月 – 現在",
+        "en": "Oct 2022 – present"
+      },
+      "ja": "NPO法人VCADシステム研究会",
+      "en": "NPO法人VCADシステム研究会"
+    },
+    {
+      "period": {
+        "ja": "2019年4月 – 現在",
+        "en": "Apr 2019 – present"
+      },
+      "ja": "精密工学会",
+      "en": "The Japan Society for Precision Engineering"
+    },
+    {
+      "period": {
+        "ja": "2016年8月 – 現在",
+        "en": "Aug 2016 – present"
+      },
+      "ja": "日本機械学会",
+      "en": "The Japan Society of Mechanical Engineers"
+    }
+  ],
+  "teaching": [
+    {
+      "period": {
+        "ja": "2025年4月 – 現在",
+        "en": "Apr 2025 – present"
+      },
+      "ja": "設計工学2・演習（明治大学）",
+      "en": "Design Engineering 2 &amp; Exercises (Meiji University)"
+    },
+    {
+      "period": {
+        "ja": "2025年4月 – 現在",
+        "en": "Apr 2025 – present"
+      },
+      "ja": "機械情報製図1（明治大学）",
+      "en": "Mechanical Engineering Informatics Drawing 1 (Meiji University)"
+    },
+    {
+      "period": {
+        "ja": "2023年4月 – 2024年7月",
+        "en": "Apr 2023 – Jul 2024"
+      },
+      "ja": "工業力学Iおよび演習（東京電機大学）",
+      "en": "Applied Mechanics Ⅰ with Exercise (Tokyo Denki University)"
+    },
+    {
+      "period": {
+        "ja": "2022年9月 – 現在",
+        "en": "Sep 2022 – present"
+      },
+      "ja": "メカトロ設計実習2（明治大学）",
+      "en": "Mechatronic Systems Design 2 (Meiji University)"
+    },
+    {
+      "period": {
+        "ja": "2022年4月 – 2025年3月",
+        "en": "Apr 2022 – Mar 2025"
+      },
+      "ja": "機械工学実験実習I・II（東京電機大学）",
+      "en": "Experiment and Practice of Mechanical EngineeringI・ Ⅱ (Tokyo Denki University)"
+    },
+    {
+      "period": {
+        "ja": "2022年4月 – 2024年7月",
+        "en": "Apr 2022 – Jul 2024"
+      },
+      "ja": "材料力学Iおよび演習（東京電機大学）",
+      "en": "Strength of Materials Ⅰ (Tokyo Denki University)"
+    }
+  ]
+}

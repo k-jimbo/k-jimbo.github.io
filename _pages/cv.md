@@ -6,16 +6,33 @@ alt_url: /en/cv/
 author_profile: true
 ---
 
-<!-- 年月と内容を「- 2020年3月　○○大学 ○○学部 卒業」のように箇条書きで書く -->
+<!-- 内容は data/site/ の CSV（education, degrees, research_experience など）から生成される -->
+{% assign cv = site.data.cv %}
 
-学歴
+現職
 ------
-準備中です。
+<p>{{ cv.current.ja }}</p>
 
 職歴
 ------
-準備中です。
+{% include dated-list.html items=cv.experience lang="ja" empty="準備中です。" %}
+
+学歴
+------
+{% include dated-list.html items=cv.education lang="ja" empty="準備中です。" %}
+
+学位
+------
+{% include dated-list.html items=cv.degrees lang="ja" empty="準備中です。" %}
+
+委員歴
+------
+{% include dated-list.html items=cv.committees lang="ja" empty="準備中です。" %}
 
 所属学会
 ------
-準備中です。
+{% include dated-list.html items=cv.memberships lang="ja" empty="準備中です。" %}
+
+担当経験のある科目
+------
+{% include dated-list.html items=cv.teaching lang="ja" empty="準備中です。" %}

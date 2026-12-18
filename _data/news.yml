@@ -2,6 +2,14 @@
 # date: 年月日（YYYY-MM-DD）、ja: 日本語、en: 英語（省略すると英語ページにも日本語を表示）
 # 本文には Markdown のリンク [文字](URL) も使える。
 
+- date: 2026-11-16
+  ja: 国際会議 ICPE2026 で共著の発表を行いました。
+  en: Our co-authored paper was presented at ICPE2026.
+
+- date: 2026-10-29
+  ja: JSST2026 & NIFS Conference で発表を行いました。
+  en: Presented at JSST2026 & NIFS Conference.
+
 - date: 2026-08-11
   ja: 国際会議 PRICM12（オーストラリア・ゴールドコースト）でポスター発表を行いました。
   en: Presented a poster at PRICM12 (Gold Coast, Australia).
@@ -9,3 +17,11 @@
 - date: 2026-04-21
   ja: 論文が *The International Journal of Advanced Manufacturing Technology* に掲載されました。
   en: Our paper was published in *The International Journal of Advanced Manufacturing Technology*.
+
+- date: 2026-04-01
+  ja: 科研費 若手研究「移動型積層造形法における複数造形装置の協調生産」（2026–2028年度）を開始しました。
+  en: Started a JSPS KAKENHI Grant-in-Aid for Early-Career Scientists project (FY2026–2028).
+
+- date: 2026-03-01
+  ja: 日本機械学会 生産システム部門の2025年度優秀講演論文表彰を受賞しました。
+  en: Received the JSME Manufacturing Systems Division Outstanding Presentation Paper Award (FY2025).

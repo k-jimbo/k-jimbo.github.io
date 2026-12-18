@@ -6,7 +6,7 @@ alt_url: /en/awards/
 author_profile: true
 ---
 
-<!-- 内容は _data/awards.yml と _data/grants.yml に書く -->
+<!-- 内容は data/site/awards.csv と data/site/research_projects.csv から生成される -->
 
 受賞
 ------

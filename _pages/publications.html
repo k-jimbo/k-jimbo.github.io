@@ -16,6 +16,7 @@ author_profile: true
   {% if others.size > 0 %}<a href="#other-papers">その他の論文</a>{% endif %}
   <a href="#international">国際会議発表</a>
   <a href="#domestic">国内学会発表</a>
+  {% if site.data.patents.size > 0 %}<a href="#patents">産業財産権</a>{% endif %}
 </p>
 
 <h2 id="journal">査読付き論文 <span class="bib-count">（{{ refereed.size }}件）</span></h2>
@@ -31,3 +32,8 @@ author_profile: true
 
 <h2 id="domestic">国内学会発表 <span class="bib-count">（{{ domestic.size }}件）</span></h2>
 {% include bib-list.html items=domestic lang="ja" %}
+
+{% if site.data.patents.size > 0 %}
+<h2 id="patents">産業財産権 <span class="bib-count">（{{ site.data.patents.size }}件）</span></h2>
+{% include bib-list.html items=site.data.patents lang="ja" %}
+{% endif %}

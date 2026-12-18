@@ -294,6 +294,38 @@
   text-decoration: none;
 }
 
+.dated-list {
+  font-size: $type-size-6;
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    display: flex;
+    gap: 1em;
+    margin-bottom: 0.6em;
+  }
+}
+
+.dl-period {
+  flex: 0 0 11.5em;
+  font-weight: bold;
+}
+
+.dl-text { flex: 1; }
+
+.dl-meta {
+  font-size: 0.9em;
+  color: var(--global-text-color-light);
+}
+
+.keyword-list {
+  font-size: $type-size-6;
+}
+
+.home-position {
+  font-weight: bold;
+}
+
 .news-list {
   font-size: $type-size-6;
   list-style: none;
