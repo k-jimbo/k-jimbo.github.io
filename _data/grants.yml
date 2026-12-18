@@ -1,0 +1,5 @@
+# 研究費（新しいものを上に）。researchmap の研究課題CSVをいただいたら自動生成に切り替える予定。
+# 例:
+# - period: "2024–2026"
+#   ja: 科学研究費助成事業 若手研究「○○に関する研究」（研究代表者）
+#   en: "JSPS KAKENHI Grant-in-Aid for Early-Career Scientists, \"XX\" (Principal Investigator)"

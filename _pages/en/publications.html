@@ -1,0 +1,33 @@
+---
+permalink: /en/publications/
+title: "Publications"
+lang: en
+alt_url: /publications/
+author_profile: true
+---
+{% comment %} Data is generated from researchmap CSV files by scripts/build_data.py {% endcomment %}
+{% assign refereed = site.data.publications | where_exp: "p", "p.refereed" %}
+{% assign others = site.data.publications | where_exp: "p", "p.refereed != true" %}
+{% assign intl = site.data.presentations | where: "scope", "international" %}
+{% assign domestic = site.data.presentations | where: "scope", "domestic" %}
+
+<p class="bib-toc">
+  <a href="#journal">Journal Papers</a>
+  {% if others.size > 0 %}<a href="#other-papers">Other Papers</a>{% endif %}
+  <a href="#international">International Conferences</a>
+  <a href="#domestic">Domestic Conferences</a>
+</p>
+
+<h2 id="journal">Peer-Reviewed Journal Papers <span class="bib-count">({{ refereed.size }})</span></h2>
+{% include bib-list.html items=refereed lang="en" %}
+
+{% if others.size > 0 %}
+<h2 id="other-papers">Other Papers <span class="bib-count">({{ others.size }})</span></h2>
+{% include bib-list.html items=others lang="en" %}
+{% endif %}
+
+<h2 id="international">International Conference Presentations <span class="bib-count">({{ intl.size }})</span></h2>
+{% include bib-list.html items=intl lang="en" %}
+
+<h2 id="domestic">Domestic Conference Presentations <span class="bib-count">({{ domestic.size }})</span></h2>
+{% include bib-list.html items=domestic lang="en" %}

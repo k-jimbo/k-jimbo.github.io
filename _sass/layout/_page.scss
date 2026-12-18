@@ -248,9 +248,64 @@
 
 /* Presenter/author line under a talk title. Same layout as .page__meta but
    in the regular body text color, since the light gray is hard to read. */
-.page__presenters {
-  @extend .page__meta;
-  color: var(--global-text-color);
+/* 業績リスト・お知らせ（_includes/bib-list.html, _includes/news.html） */
+.bib-toc {
+  margin-bottom: 1.5em;
+  font-size: $type-size-6;
+
+  a { margin-right: 1.2em; }
+}
+
+.bib-count {
+  font-size: $type-size-6;
+  font-weight: normal;
+  color: var(--global-text-color-light);
+}
+
+.bib-year {
+  margin: 1.2em 0 0.4em;
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid var(--global-border-color);
+  font-size: $type-size-5;
+}
+
+.bib-list {
+  font-size: $type-size-6;
+
+  li { margin-bottom: 0.6em; }
+}
+
+.bib-list--flat {
+  padding-left: 1.2em;
+}
+
+.bib-tag {
+  font-weight: bold;
+  color: var(--global-link-color);
+}
+
+.bib-link {
+  display: inline-block;
+  margin-left: 0.3em;
+  padding: 0 0.5em;
+  border: 1px solid var(--global-link-color);
+  border-radius: 3px;
+  font-size: 0.85em;
+  text-decoration: none;
+}
+
+.news-list {
+  font-size: $type-size-6;
+  list-style: none;
+  padding-left: 0;
+
+  li { margin-bottom: 0.4em; }
+}
+
+.news-date {
+  display: inline-block;
+  min-width: 6.5em;
+  font-weight: bold;
 }
 
 

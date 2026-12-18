@@ -1,0 +1,11 @@
+# ホームの「お知らせ」。新しいものを上に書く。
+# date: 年月日（YYYY-MM-DD）、ja: 日本語、en: 英語（省略すると英語ページにも日本語を表示）
+# 本文には Markdown のリンク [文字](URL) も使える。
+
+- date: 2026-08-11
+  ja: 国際会議 PRICM12（オーストラリア・ゴールドコースト）でポスター発表を行いました。
+  en: Presented a poster at PRICM12 (Gold Coast, Australia).
+
+- date: 2026-04-21
+  ja: 論文が *The International Journal of Advanced Manufacturing Technology* に掲載されました。
+  en: Our paper was published in *The International Journal of Advanced Manufacturing Technology*.

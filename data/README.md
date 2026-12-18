@@ -1,17 +1,16 @@
 # data/
 
-`rm_published_papers.csv` を配置してください（researchmap からエクスポートした業績CSV、UTF-8 BOM付き、
-1行目が見出し行 "published_papers"、2行目がヘッダ行）。
+researchmap からエクスポートした CSV を置く場所です（サイトには公開されません）。
 
-配置後、以下を実行すると `_publications/` 配下に業績ページが生成されます。
-1論文につき1ファイルで、日本語と英語の書誌情報を同じページ内に併記します。
+- `rm_published_papers<日付>.csv` … 論文
+- `rm_presentations<日付>.csv` … 講演・口頭発表等（独自列「講演論文集のページ番号」「発表番号」を追加可）
 
-```bash
-python scripts/convert_publications.py
+CSV を置いたら、リポジトリのルートで次を実行します。日付が最も新しい CSV が自動で使われます。
+
+```
+python scripts/build_data.py
 ```
 
-CSVを差し替えて再実行しても問題ありません。前回このスクリプトが生成したファイルは
-実行のたびにいったん削除してから再生成されるため、重複や消し忘れは発生しません
-（手動で作成した `_publications/` 内の既存ファイルは対象外です）。
-
-詳細は [`scripts/convert_publications.py`](../scripts/convert_publications.py) 冒頭のdocstringを参照してください。
+結果は `_data/publications.json` と `_data/presentations.json` に書き出され、
+業績ページ（`/publications/`、`/en/publications/`）に表示されます。
+古い CSV は削除してかまいません。

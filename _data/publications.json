@@ -1,0 +1,236 @@
+[
+  {
+    "id": "53429043",
+    "date": "2026-04-21",
+    "year": "2026",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": true,
+    "ja": {
+      "citation": "<strong>Koki Jimbo</strong>, Shinya Morita, Toshitake Tateno, “Design and one-shot fabrication of a 2-DOF tendon-driven robotic finger via additive manufacturing using continuous CFRP,” <i>The International Journal of Advanced Manufacturing Technology</i> (2026).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s00170-026-18134-1"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Shinya Morita, Toshitake Tateno, “Design and one-shot fabrication of a 2-DOF tendon-driven robotic finger via additive manufacturing using continuous CFRP,” <i>The International Journal of Advanced Manufacturing Technology</i> (2026).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s00170-026-18134-1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "50370988",
+    "date": "2025-01-01",
+    "year": "2025",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": false,
+    "ja": {
+      "citation": "<strong>Koki Jimbo</strong>, “Design and simulation of inchworm robot locomotion for mobile additive manufacturing,” <i>Journal of Advanced Simulation in Science and Engineering</i>, Vol. 12, No. 1, pp. 295–310 (2025).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.15748/jasse.12.295"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, “Design and simulation of inchworm robot locomotion for mobile additive manufacturing,” <i>Journal of Advanced Simulation in Science and Engineering</i>, Vol. 12, No. 1, pp. 295–310 (2025).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.15748/jasse.12.295"
+        }
+      ]
+    }
+  },
+  {
+    "id": "49643191",
+    "date": "2024-09-01",
+    "year": "2024",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": true,
+    "ja": {
+      "citation": "<strong>Koki Jimbo</strong>, Tohru Shitani, Satoshi Nakajima, Shinya Morita, “Design Optimization of Continuous Fiber Arrangement Using Lamination Parameters in Material Extrusion-Based Additive Manufacturing,” <i>International Journal of Automation Technology</i>, Vol. 18, No. 5, pp. 712–720 (2024).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.20965/ijat.2024.p0712"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Tohru Shitani, Satoshi Nakajima, Shinya Morita, “Design Optimization of Continuous Fiber Arrangement Using Lamination Parameters in Material Extrusion-Based Additive Manufacturing,” <i>International Journal of Automation Technology</i>, Vol. 18, No. 5, pp. 712–720 (2024).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.20965/ijat.2024.p0712"
+        }
+      ]
+    }
+  },
+  {
+    "id": "46715707",
+    "date": "2024-01-01",
+    "year": "2024",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": true,
+    "ja": {
+      "citation": "<strong>Koki Jimbo</strong>, “Material extrusion-based additive manufacturing with multi-legged robot: fundamental investigation of path planning and manufacturing capabilities,” <i>Journal of Advanced Simulation in Science and Engineering</i>, Vol. 11, No. 1, pp. 222–235 (2024).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.15748/jasse.11.222"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, “Material extrusion-based additive manufacturing with multi-legged robot: fundamental investigation of path planning and manufacturing capabilities,” <i>Journal of Advanced Simulation in Science and Engineering</i>, Vol. 11, No. 1, pp. 222–235 (2024).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.15748/jasse.11.222"
+        }
+      ]
+    }
+  },
+  {
+    "id": "37582012",
+    "date": "2023-01-01",
+    "year": "2023",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": true,
+    "ja": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Graph-based optimization of continuous extrusion path in FRP-AM for compliant mechanism fabrication,” <i>Journal of Advanced Mechanical Design, Systems, and Manufacturing</i>, Vol. 17, No. 1, JAMDSM0005 (2023).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1299/jamdsm.2023jamdsm0005"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Graph-based optimization of continuous extrusion path in FRP-AM for compliant mechanism fabrication,” <i>Journal of Advanced Mechanical Design, Systems, and Manufacturing</i>, Vol. 17, No. 1, JAMDSM0005 (2023).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1299/jamdsm.2023jamdsm0005"
+        }
+      ]
+    }
+  },
+  {
+    "id": "37582011",
+    "date": "2022-03-01",
+    "year": "2022",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": true,
+    "ja": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Design optimization of infill pattern structure and continuous fiber path for CFRP-AM: Simultaneous optimization of topology and fiber arrangement for minimum material cost,” <i>Precision Engineering</i>, Vol. 74, pp. 447–459 (2022).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.precisioneng.2021.10.009"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Design optimization of infill pattern structure and continuous fiber path for CFRP-AM: Simultaneous optimization of topology and fiber arrangement for minimum material cost,” <i>Precision Engineering</i>, Vol. 74, pp. 447–459 (2022).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.precisioneng.2021.10.009"
+        }
+      ]
+    }
+  },
+  {
+    "id": "37582013",
+    "date": "2021-01-01",
+    "year": "2021",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": false,
+    "ja": {
+      "citation": "<strong>神保康紀</strong>，舘野寿丈：CFRP-AMで製作されたインフィルパターン構造を要素とするFEMシミュレーション，精密工学会誌，Vol. 87, No. 1, pp. 127–133（2021）．",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.2493/jjspe.87.127"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “FEM Simulation as an Element Based on Infill Pattern Structures Fabricated with CFRP-AM,” <i>Journal of JSPE</i>, Vol. 87, No. 1, pp. 127–133 (2021).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.2493/jjspe.87.127"
+        }
+      ]
+    }
+  },
+  {
+    "id": "37582015",
+    "date": "2019-05-05",
+    "year": "2019",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": false,
+    "ja": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Shape Contraction in Sintering of 3D Objects Fabricated via Metal Material Extrusion in Additive Manufacturing,” <i>International Journal of Automation Technology</i>, Vol. 13, No. 3, pp. 354–360 (2019).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.20965/ijat.2019.p0354"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Shape Contraction in Sintering of 3D Objects Fabricated via Metal Material Extrusion in Additive Manufacturing,” <i>International Journal of Automation Technology</i>, Vol. 13, No. 3, pp. 354–360 (2019).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.20965/ijat.2019.p0354"
+        }
+      ]
+    }
+  },
+  {
+    "id": "37582016",
+    "date": "2019-03-01",
+    "year": "2019",
+    "type": "scientific_journal",
+    "refereed": true,
+    "featured": false,
+    "ja": {
+      "citation": "<strong>神保康紀</strong>，舘野寿丈：AMによる製作を想定した引張強度に関して等方性を有する格子構造の設計，日本機械学会論文集，Vol. 85, No. 871, p. 18-00098（2019）．",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1299/transjsme.18-00098"
+        }
+      ]
+    },
+    "en": {
+      "citation": "<strong>Koki Jimbo</strong>, Toshitake Tateno, “Design of isotropic-tensile-strength lattice structure fabricated by AM,” <i>Transactions of the JSME (in Japanese)</i>, Vol. 85, No. 871, p. 18-00098 (2019).",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1299/transjsme.18-00098"
+        }
+      ]
+    }
+  }
+]

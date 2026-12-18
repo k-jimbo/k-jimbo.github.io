@@ -1,0 +1,25 @@
+{% comment %}
+  業績リスト（年見出し＋通し番号。新しいものほど番号が大きい）
+  使い方: {% include bib-list.html items=site.data.publications lang="ja" %}
+    items : _data/publications.json などの配列（新しい順に並んでいること）
+    lang  : "ja" または "en"（各業績の ja / en のどちらを表示するか）
+    flat  : true にすると年見出しと番号を付けない（ホームの主要業績用）
+{% endcomment %}
+{% assign bib_lang = include.lang | default: "ja" %}
+{% if include.flat %}
+<ul class="bib-list bib-list--flat">
+{% for it in include.items %}{% assign c = it[bib_lang] %}<li>{{ c.citation }}{% for l in c.links %} <a class="bib-link" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</li>
+{% endfor %}
+</ul>
+{% else %}
+{% assign bib_count = include.items | size %}
+{% assign bib_groups = include.items | group_by: "year" %}
+{% for g in bib_groups %}
+<h3 class="bib-year">{{ g.name }}</h3>
+<ol class="bib-list" reversed start="{{ bib_count }}">
+{% for it in g.items %}{% assign c = it[bib_lang] %}<li>{{ c.citation }}{% for l in c.links %} <a class="bib-link" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</li>
+{% endfor %}
+</ol>
+{% assign bib_count = bib_count | minus: g.size %}
+{% endfor %}
+{% endif %}

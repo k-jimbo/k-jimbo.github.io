@@ -1,0 +1,9 @@
+{% comment %}
+  お知らせ一覧（_data/news.yml）。使い方: {% include news.html lang="ja" limit=5 %}
+{% endcomment %}
+{% assign news_lang = include.lang | default: "ja" %}
+{% assign news_limit = include.limit | default: 5 %}
+<ul class="news-list">
+{% for n in site.data.news limit: news_limit %}{% assign text = n[news_lang] | default: n.ja %}<li><span class="news-date">{% if news_lang == "en" %}{{ n.date | date: "%b %Y" }}{% else %}{{ n.date | date: "%Y年%-m月" }}{% endif %}</span> {{ text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+{% endfor %}
+</ul>

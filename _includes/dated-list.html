@@ -1,0 +1,15 @@
+{% comment %}
+  期間付きの箇条書き（受賞・研究費など）。
+  使い方: {% include dated-list.html items=site.data.awards lang="ja" empty="準備中です。" %}
+  各要素: period（例 "2024年3月" / "2024–2026"）、ja、en（en が無ければ ja を表示）
+{% endcomment %}
+{% assign dl_lang = include.lang | default: "ja" %}
+{% assign dl_count = include.items | size %}
+{% if dl_count > 0 %}
+<ul class="news-list">
+{% for it in include.items %}{% assign text = it[dl_lang] | default: it.ja %}<li><span class="news-date">{{ it.period }}</span> {{ text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+{% endfor %}
+</ul>
+{% else %}
+<p>{{ include.empty }}</p>
+{% endif %}

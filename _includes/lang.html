@@ -1,0 +1,4 @@
+{% comment %}
+  ページの言語（front matter の lang。省略時は日本語）と、それに応じたサイト名・説明文を決める。
+  default.html の先頭で読み込まれ、以降のインクルードから参照される。
+{% endcomment %}{% assign page_lang = page.lang | default: "ja" %}{% if page_lang == "en" %}{% assign site_title = site.title_en | default: site.title %}{% assign site_description = site.description_en | default: site.description %}{% assign home_url = "/en/" %}{% else %}{% assign site_title = site.title %}{% assign site_description = site.description %}{% assign home_url = "/" %}{% endif %}
